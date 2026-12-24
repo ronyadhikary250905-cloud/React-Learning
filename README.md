@@ -119,7 +119,6 @@ I believe in learning by building projects and improving my problem-solving and 
 **Let's Connect!**
 
 - GitHub: [Rony Adhikary](https://github.com/ronyadhikary250905-cloud)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
 
 ---
 
