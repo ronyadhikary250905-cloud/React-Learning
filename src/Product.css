@@ -1,0 +1,29 @@
+
+.Product {
+  border: 1px solid black;
+  border-radius: 14px;
+  width: 220px;
+  min-height: 250px;
+  box-sizing: border-box;
+  padding: 12px 10px 0;
+  margin: 10px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.Product h4 {
+  margin: 8px 0;
+  text-align: center;
+}
+
+.Product ul {
+  padding-left: 20px;
+  margin: 8px 0 15px;
+  flex-grow: 1;
+}
+
+.Product li {
+  margin-bottom: 5px;
+}
+
